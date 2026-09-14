@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>ТЕСТ B: картинка с сервера multicarservice.ru (логотип)</title>
+<meta name="robots" content="noindex">
+
+<!-- Страница на GitHub Pages, но og:image ведёт ПРЯМО на файл на сервере multicarservice.ru -->
+<!-- Это тот же файл, что стоит в og:image на https://multicarservice.ru/ -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="">
+<meta property="og:title" content="ТЕСТ B: логотип с сервера multicarservice.ru">
+<meta property="og:description" content="Страница на GitHub Pages, но картинка загружается напрямую с сервера multicarservice.ru. Если превью не строится (а в ТЕСТЕ A строилось) — дело в сервере multicarservice.ru.">
+<meta property="og:image" content="https://multicarservice.ru/upload/medialibrary/64f/iu5uv50giefqfv9dw6w98m1z62vqfkfc.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="107">
+<meta property="og:site_name" content="OG diagnostic test">
+
+<style>
+  body{font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.5;color:#222}
+  .badge{display:inline-block;background:#b3261e;color:#fff;padding:4px 10px;border-radius:6px;font-size:13px}
+  img{max-width:100%;border:1px solid #ddd;border-radius:6px;margin-top:16px;background:#eee}
+  .note{background:#fff6e5;border-left:4px solid #e0a800;padding:10px 14px;margin-top:16px}
+</style>
+</head>
+<body>
+<span class="badge">ТЕСТ B — хостинг multicarservice.ru</span>
+<h1>Логотип, загружаемый напрямую с multicarservice.ru</h1>
+<p>Страница размещена на GitHub Pages, но картинка (<code>og:image</code>) ссылается напрямую на файл на сервере multicarservice.ru: тот же самый, что используется в og:image на реальной главной странице сайта.</p>
+<div class="note"><b>Обратите внимание:</b> реальный размер этой картинки — 1024×107 px (узкая полоска-логотип), а не рекомендуемые для превью 1200×630. Если превью не строится, возможная причина не только в блокировке, но и в нестандартных пропорциях картинки — это стоит учитывать при выводах.</div>
+<p>Картинка ниже должна подгрузиться (это проверка из вашего браузера — она не показывает, что видит именно Telegram):</p>
+<img src="https://multicarservice.ru/upload/medialibrary/64f/iu5uv50giefqfv9dw6w98m1z62vqfkfc.png" alt="Логотип multicarservice.ru">
+<p><a href="index.html">← ко всем тестам и инструкции</a></p>
+</body>
+</html>
